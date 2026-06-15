@@ -2,7 +2,7 @@ Online Retail Business Intelligence Dashboard
 
 A key feature of this project is the implementation of button-based navigation across multiple report pages.
 
-Rather than presenting all visualisations on a single dashboard page, the report is structured into dedicated analytical views:
+Rather than presenting all visualisations on a multiple dashboard pages using buttons, the report is structured into dedicated analytical views:
 
 Executive Overview
 Time & Behaviour Analysis
